@@ -1,0 +1,223 @@
+[
+  {
+    "id": "M01",
+    "name": "Baudhayana",
+    "era": "c. 800 BCE",
+    "domain": "Ancient Vedic Geometry",
+    "signature_work": "Baudhayana Shulba Sutra",
+    "breakthroughs": [
+      "Stated the diagonal theorem of a rectangle (Pythagorean theorem) centuries before Pythagoras.",
+      "Provided geometric procedures to construct sacred fire altars (Vedis) and transform squares into circles.",
+      "Calculated an accurate rational approximation for the square root of 2."
+    ],
+    "quiz_cue": "Author of the earliest Shulba Sutra who stated the diagonal theorem for Vedic fire altars."
+  },
+  {
+    "id": "M02",
+    "name": "Pingala",
+    "era": "c. 3rd–2nd Century BCE",
+    "domain": "Combinatorics & Binary Systems",
+    "signature_work": "Chandahshastra",
+    "breakthroughs": [
+      "Described binary number representations using short (laghu) and long (guru) Sanskrit syllables.",
+      "Introduced Meru Prastara (Pascal's triangle) to compute binomial coefficients for poetic meters."
+    ],
+    "quiz_cue": "Analyzed Sanskrit poetic meters using binary sequences and Meru Prastara."
+  },
+  {
+    "id": "M03",
+    "name": "Aryabhata",
+    "era": "476–550 CE",
+    "domain": "Classical Astronomy & Algebra",
+    "signature_work": "Aryabhatiya (499 CE)",
+    "breakthroughs": [
+      "Composed Aryabhatiya at age 23, approximating pi to 3.1416.",
+      "Developed the Kuttaka ('Pulverizer') algorithm for solving linear Diophantine equations (ax + by = c).",
+      "Constructed early sine tables (jya) and scientifically explained solar and lunar eclipses."
+    ],
+    "quiz_cue": "Wrote Aryabhatiya at age 23 and created the 'Pulverizer' algorithm; India's first satellite was named after him."
+  },
+  {
+    "id": "M04",
+    "name": "Varahamihira",
+    "era": "505–587 CE",
+    "domain": "Combinatorics & Trigonometry",
+    "signature_work": "Brihat Samhita & Pancha-Siddhantika",
+    "breakthroughs": [
+      "Constructed a 4x4 pan-diagonal magic square (magic constant 34) to solve perfume-mixing combinatorics.",
+      "Discovered fundamental trigonometric identities including sin^2(x) + cos^2(x) = 1."
+    ],
+    "quiz_cue": "6th-century Ujjain polymath famous for a 4x4 pan-diagonal magic square and trigonometric identities."
+  },
+  {
+    "id": "M05",
+    "name": "Brahmagupta",
+    "era": "c. 598–668 CE",
+    "domain": "Arithmetic & Cyclic Geometry",
+    "signature_work": "Brahmasphutasiddhanta (628 CE)",
+    "breakthroughs": [
+      "First to define zero as a true number with explicit arithmetic rules and formal rules for negative numbers ('fortunes' and 'debts').",
+      "Derived Brahmagupta's formula for the area of a cyclic quadrilateral: sqrt((s-a)(s-b)(s-c)(s-d)).",
+      "Provided general solutions to quadratic equations and early methods for Pell's equation."
+    ],
+    "quiz_cue": "Head of the Ujjain observatory who formalized zero as a number and generalized Heron's formula."
+  },
+  {
+    "id": "M06",
+    "name": "Bhaskara I",
+    "era": "c. 600–680 CE",
+    "domain": "Trigonometry & Decimal Notation",
+    "signature_work": "Mahabhaskariya & Aryabhatiyabhasya",
+    "breakthroughs": [
+      "First known mathematician to write numbers in the Hindu decimal place-value system using a circle for zero.",
+      "Derived a remarkably accurate rational approximation formula for sin(x) without infinite series."
+    ],
+    "quiz_cue": "7th-century commentator on Aryabhata who wrote a circle for zero and created a rational sine approximation."
+  },
+  {
+    "id": "M07",
+    "name": "Mahaviracharya & Sridharacharya",
+    "era": "8th–9th Century CE",
+    "domain": "Pure Algebra & Quadratic Equations",
+    "signature_work": "Ganita Sara Samgraha & Patiganita",
+    "breakthroughs": [
+      "Mahaviracharya wrote Ganita Sara Samgraha, the earliest surviving Indian text devoted solely to mathematics separate from astronomy.",
+      "Sridharacharya derived the general quadratic root formula (Sridharacharya's Formula) by multiplying by 4a and completing the square."
+    ],
+    "quiz_cue": "Authors of Ganita Sara Samgraha (pure math) and Sridharacharya's quadratic root formula."
+  },
+  {
+    "id": "M08",
+    "name": "Bhaskara II (Bhaskaracharya)",
+    "era": "1114–1185 CE",
+    "domain": "Diophantine Analysis & Early Calculus",
+    "signature_work": "Siddhanta Shiromani (Lilavati & Bijaganita)",
+    "breakthroughs": [
+      "Perfected the Chakravala ('Wheel') cyclic algorithm for solving Pell's equation (x^2 - Ny^2 = 1).",
+      "Anticipated Rolle's Theorem and differential calculus by analyzing instantaneous planetary velocity (tatkalika-gati).",
+      "Authored Lilavati, a celebrated poetic arithmetic treatise named after his daughter."
+    ],
+    "quiz_cue": "Authored Lilavati, anticipated Rolle's Theorem, and perfected the cyclic 'Wheel' algorithm."
+  },
+  {
+    "id": "M09",
+    "name": "Acharya Hemachandra",
+    "era": "1089–1172 CE",
+    "domain": "Sequences & Prosody",
+    "signature_work": "Chandonushasana (c. 1150 CE)",
+    "breakthroughs": [
+      "Described the Fibonacci sequence (1, 1, 2, 3, 5, 8...) 50 years before Fibonacci while counting poetic syllable patterns."
+    ],
+    "quiz_cue": "12th-century Jain scholar who discovered Fibonacci/Hemachandra numbers half a century before Europe."
+  },
+  {
+    "id": "M10",
+    "name": "Madhava of Sangamagrama & Nilakantha Somayaji",
+    "era": "14th–16th Century CE",
+    "domain": "Infinite Series & Planetary Models",
+    "signature_work": "Kerala School Treatises, Yuktibhasa & Tantrasangraha",
+    "breakthroughs": [
+      "Madhava founded the Kerala School and discovered infinite power series for pi, sine, and cosine centuries before Newton and Leibniz.",
+      "Jyesthadeva compiled geometric proofs of Madhava's series in Yuktibhasa, the world's first calculus text.",
+      "Nilakantha Somayaji authored Tantrasangraha (1500 CE) and proposed a quasi-heliocentric planetary model."
+    ],
+    "quiz_cue": "Kerala School pioneers of trigonometric infinite series, Yuktibhasa, and Tantrasangraha."
+  },
+  {
+    "id": "M11",
+    "name": "Srinivasa Ramanujan",
+    "era": "1887–1920",
+    "domain": "Number Theory & Infinite Series",
+    "signature_work": "Ramanujan's Notebooks & Lost Notebook",
+    "breakthroughs": [
+      "National Mathematics Day (December 22) commemorates his birth anniversary.",
+      "Discovered the taxicab number 1729, rapidly converging 1/pi series, partition formulas, and mock theta functions."
+    ],
+    "quiz_cue": "Honored on December 22; famous for 1729, mock theta functions, and rapidly converging 1/pi series."
+  },
+  {
+    "id": "M12",
+    "name": "Prasanta Chandra (P.C.) Mahalanobis",
+    "era": "1893–1972",
+    "domain": "Applied Statistics & Data Science",
+    "signature_work": "On the Generalised Distance in Statistics (1936)",
+    "breakthroughs": [
+      "Founded the Indian Statistical Institute (ISI) in Kolkata in 1931.",
+      "Invented the Mahalanobis distance, which accounts for feature covariance and correlations in multivariate data."
+    ],
+    "quiz_cue": "Founder of ISI Kolkata and creator of the covariance-adjusted Mahalanobis distance."
+  },
+  {
+    "id": "M13",
+    "name": "Satyendra Nath (S.N.) Bose",
+    "era": "1894–1974",
+    "domain": "Quantum Statistics & Mathematical Physics",
+    "signature_work": "Planck's Law and the Hypothesis of Light Quanta (1924)",
+    "breakthroughs": [
+      "Collaborated with Albert Einstein to formulate Bose-Einstein statistics and predict Bose-Einstein condensates.",
+      "Integer-spin subatomic particles (including photons and the Higgs boson) are named bosons in his honor."
+    ],
+    "quiz_cue": "Co-developed quantum statistics with Einstein and lent his surname to bosons."
+  },
+  {
+    "id": "M14",
+    "name": "D.R. Kaprekar & Shakuntala Devi",
+    "era": "20th Century",
+    "domain": "Recreational Math & Mental Calculation",
+    "signature_work": "Kaprekar's Routine & Figuring: The Joy of Numbers",
+    "breakthroughs": [
+      "D.R. Kaprekar discovered Kaprekar's Constants (6174 for 4-digit numbers and 495 for 3-digit numbers).",
+      "Shakuntala Devi ('The Human Computer') set a 1982 Guinness World Record by multiplying two 13-digit numbers in 28 seconds."
+    ],
+    "quiz_cue": "Famous for Kaprekar's Constant (6174) and Guinness-record mental multiplication."
+  },
+  {
+    "id": "M15",
+    "name": "C.R. Rao & S.R. Srinivasa Varadhan",
+    "era": "1920–Present",
+    "domain": "Estimation & Probability Theory",
+    "signature_work": "Cramer-Rao Bound (1945) & Theory of Large Deviations",
+    "breakthroughs": [
+      "C.R. Rao co-discovered the Cramer-Rao lower bound for unbiased estimators and won the 2023 International Prize in Statistics at age 102.",
+      "S.R.S. Varadhan won the 2007 Abel Prize for his unified theory of large deviations in probability."
+    ],
+    "quiz_cue": "Winners of the International Prize in Statistics (2023) and the Abel Prize (2007)."
+  },
+  {
+    "id": "M16",
+    "name": "Harish-Chandra & Roddam Narasimha",
+    "era": "1923–2020",
+    "domain": "Representation Theory & Fluid Dynamics",
+    "signature_work": "Harish-Chandra Character Formula & Boundary Layer Transition",
+    "breakthroughs": [
+      "Harish-Chandra formulated his Character Formula for semisimple Lie groups, laying groundwork for the Langlands program.",
+      "Roddam Narasimha co-developed the Roddam-Narasimha transition model in fluid dynamics and aerospace science."
+    ],
+    "quiz_cue": "Pioneers of Lie group harmonic analysis and aerospace fluid dynamics."
+  },
+  {
+    "id": "M17",
+    "name": "Manjul Bhargava & Akshay Venkatesh",
+    "era": "Contemporary Fields Medalists",
+    "domain": "Algebraic & Analytic Number Theory",
+    "signature_work": "Higher Composition Laws & Homogeneous Dynamics",
+    "breakthroughs": [
+      "Manjul Bhargava became the first person of Indian origin to win the Fields Medal (2014) using 2x2x2 integer hypercubes.",
+      "Akshay Venkatesh won the 2018 Fields Medal for synthesizing analytic number theory, dynamics, and topology."
+    ],
+    "quiz_cue": "Indian-origin Fields Medalists of 2014 and 2018."
+  },
+  {
+    "id": "M18",
+    "name": "Sujatha Ramdorai, Raman Parimala & Neena Gupta",
+    "era": "Contemporary Algebraists",
+    "domain": "Algebraic Geometry, Commutative Algebra & Iwasawa Theory",
+    "signature_work": "Zariski Cancellation Problem & Quadratic Forms",
+    "breakthroughs": [
+      "Sujatha Ramdorai became the first Indian winner of the ICTP Ramanujan Prize (2006) for Iwasawa theory.",
+      "Raman Parimala won the 2019 Infosys Prize for breakthroughs in quadratic forms and Galois cohomology.",
+      "Neena Gupta won the 2021 Ramanujan Prize for solving the 70-year-old Zariski Cancellation Problem."
+    ],
+    "quiz_cue": "Leading Indian women mathematicians recognized for Iwasawa theory, quadratic forms, and the Zariski Cancellation Problem."
+  }
+]
