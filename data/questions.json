@@ -1,0 +1,507 @@
+[
+  {
+    "id": "Q01",
+    "category": "National Mathematics Day",
+    "difficulty": "Easy",
+    "question": "National Mathematics Day is celebrated in India every year on December 22 to honor the birth anniversary of which mathematician?",
+    "options": ["Srinivasa Ramanujan", "Aryabhata", "Satyendra Nath Bose", "C.R. Rao"],
+    "answer": "Srinivasa Ramanujan",
+    "hint": "Born in Erode in 1887, his life inspired 'The Man Who Knew Infinity'.",
+    "explanation": "December 22 was declared National Mathematics Day in 2012 on Srinivasa Ramanujan's birth anniversary."
+  },
+  {
+    "id": "Q02",
+    "category": "Number Theory",
+    "difficulty": "Easy",
+    "question": "Which famous 'Hardy-Ramanujan Number' is the smallest positive integer expressible as the sum of two positive cubes in two different ways?",
+    "options": ["1729", "1089", "6174", "2520"],
+    "answer": "1729",
+    "hint": "It equals 1^3 + 12^3 and 9^3 + 10^3.",
+    "explanation": "1729 is the smallest taxicab number, famously identified by Ramanujan during a hospital visit by G.H. Hardy."
+  },
+  {
+    "id": "Q03",
+    "category": "Recreational Math",
+    "difficulty": "Medium",
+    "question": "D.R. Kaprekar discovered a constant reached within 7 iterations by subtracting the ascending and descending arrangements of any 4-digit number (with at least two distinct digits). What is it?",
+    "options": ["6174", "495", "1729", "142857"],
+    "answer": "6174",
+    "hint": "Applying the routine to this number gives 7641 - 1467 = 6174.",
+    "explanation": "6174 is known as Kaprekar's Constant for 4-digit numbers."
+  },
+  {
+    "id": "Q04",
+    "category": "Recreational Math",
+    "difficulty": "Medium",
+    "question": "What is the 3-digit Kaprekar's Constant reached when applying Kaprekar's routine to 3-digit numbers with at least two distinct digits?",
+    "options": ["495", "617", "297", "594"],
+    "answer": "495",
+    "hint": "Notice that 954 - 459 equals this exact number.",
+    "explanation": "495 is the unique fixed point of Kaprekar's routine for 3-digit integers."
+  },
+  {
+    "id": "Q05",
+    "category": "Classical Algebra",
+    "difficulty": "Medium",
+    "question": "In his 5th-century treatise Aryabhatiya, what is the Sanskrit name of Aryabhata's algorithm for solving linear indeterminate equations (ax + by = c)?",
+    "options": ["Kuttaka (Pulverizer)", "Chakravala method", "Katapayadi system", "Shulba method"],
+    "answer": "Kuttaka (Pulverizer)",
+    "hint": "The term literally translates to 'pulverizing' large coefficients into smaller remainders.",
+    "explanation": "Kuttaka uses repeated Euclidean division to break down coefficients and find integer solutions."
+  },
+  {
+    "id": "Q06",
+    "category": "Classical Astronomy & Math",
+    "difficulty": "Easy",
+    "question": "At what young age did Aryabhata compose his landmark mathematical and astronomical treatise Aryabhatiya in 499 CE?",
+    "options": ["23", "18", "32", "40"],
+    "answer": "23",
+    "hint": "He completed the 121 verses in his early twenties.",
+    "explanation": "Aryabhata explicitly mentions in the text that he wrote Aryabhatiya at age 23."
+  },
+  {
+    "id": "Q07",
+    "category": "Classical Geometry",
+    "difficulty": "Easy",
+    "question": "What decimal approximation for pi did Aryabhata provide in Aryabhatiya by stating that a circle of diameter 20,000 has a circumference of 62,832?",
+    "options": ["3.1416", "3.1428", "3.1400", "3.1622"],
+    "answer": "3.1416",
+    "hint": "Divide 62,832 by 20,000.",
+    "explanation": "62,832 / 20,000 = 3.1416, accurate to four decimal places, which Aryabhata noted was an approximation (asanna)."
+  },
+  {
+    "id": "Q08",
+    "category": "Arithmetic Foundations",
+    "difficulty": "Easy",
+    "question": "Which 7th-century mathematician from Ujjain was the first to formalize zero as a true number with explicit arithmetic rules and rules for negative numbers?",
+    "options": ["Brahmagupta", "Bhaskara I", "Varahamihira", "Mahavira"],
+    "answer": "Brahmagupta",
+    "hint": "His 628 CE work Brahmasphutasiddhanta referred to positive numbers as 'fortunes' and negative numbers as 'debts'.",
+    "explanation": "Brahmagupta established the first systematic rules for arithmetic with zero and negative numbers."
+  },
+  {
+    "id": "Q09",
+    "category": "Cyclic Geometry",
+    "difficulty": "Medium",
+    "question": "Brahmagupta's formula generalizes Heron's triangle area formula to find the area of which geometric figure?",
+    "options": ["Cyclic quadrilateral", "Regular pentagon", "Elliptical sector", "Frustum of a cone"],
+    "answer": "Cyclic quadrilateral",
+    "hint": "It applies to any 4-sided polygon whose vertices all lie on a single circle.",
+    "explanation": "Brahmagupta's formula gives Area = sqrt((s-a)(s-b)(s-c)(s-d)) for a cyclic quadrilateral with semiperimeter s."
+  },
+  {
+    "id": "Q10",
+    "category": "Diophantine Equations",
+    "difficulty": "Hard",
+    "question": "Which cyclic 'Wheel' algorithm did Bhaskara II perfect in the 12th century to solve Pell's equation (x^2 - Ny^2 = 1)?",
+    "options": ["Chakravala method", "Kuttaka method", "Horner's method", "Anmilana method"],
+    "answer": "Chakravala method",
+    "hint": "Its Sanskrit name means 'wheel', reflecting how each step cycles back into the next.",
+    "explanation": "The Chakravala method finds minimal integer solutions to Pell's equation centuries before Lagrange."
+  },
+  {
+    "id": "Q11",
+    "category": "Classical Treatises",
+    "difficulty": "Easy",
+    "question": "Bhaskara II wrote a famous, poetic arithmetic problem book named after whom?",
+    "options": ["His daughter Lilavati", "His teacher Brahmagupta", "King Vikramaditya", "Queen Prabhavati"],
+    "answer": "His daughter Lilavati",
+    "hint": "Many problems in the book are framed as playful riddles addressed to a young girl.",
+    "explanation": "Lilavati is the first volume of Bhaskara II's Siddhanta Shiromani, named after his daughter."
+  },
+  {
+    "id": "Q12",
+    "category": "Early Calculus",
+    "difficulty": "Hard",
+    "question": "In Siddhanta Shiromani, Bhaskara II anticipated which fundamental theorem of differential calculus regarding a function whose derivative vanishes at extrema?",
+    "options": ["Rolle's Theorem", "Stokes' Theorem", "Green's Theorem", "Cauchy's Residue Theorem"],
+    "answer": "Rolle's Theorem",
+    "hint": "He noted that at the highest point of a planet's motion, its instantaneous velocity (tatkalika-gati) is zero.",
+    "explanation": "Bhaskara II described early differential concepts equivalent to Rolle's theorem over 500 years before Michel Rolle."
+  },
+  {
+    "id": "Q13",
+    "category": "Infinite Series",
+    "difficulty": "Medium",
+    "question": "Madhava of Sangamagrama founded which renowned school of mathematics in southern India during the 14th century?",
+    "options": ["Kerala School of Astronomy and Mathematics", "Ujjain Mathematical School", "Nalanda Academy", "Pataliputra School"],
+    "answer": "Kerala School of Astronomy and Mathematics",
+    "hint": "Located on the Malabar Coast, this school pioneered infinite trigonometric power series.",
+    "explanation": "Madhava founded the Kerala School, which made breakthroughs in infinite series and calculus."
+  },
+  {
+    "id": "Q14",
+    "category": "History of Calculus",
+    "difficulty": "Medium",
+    "question": "Which 16th-century Malayalam treatise by Jyesthadeva compiles and provides geometric proofs for Madhava's infinite series?",
+    "options": ["Yuktibhasa", "Tantrasangraha", "Karanapaddhati", "Sadratnamala"],
+    "answer": "Yuktibhasa",
+    "hint": "The title translates to 'Explanation of Methods' and is widely regarded as the world's first calculus text.",
+    "explanation": "Yuktibhasa systematically proves infinite series expansions for pi, sine, cosine, and arctangent."
+  },
+  {
+    "id": "Q15",
+    "category": "Infinite Series",
+    "difficulty": "Medium",
+    "question": "The infinite alternating series pi/4 = 1 - 1/3 + 1/5 - 1/7 + ... is jointly named after Gottfried Leibniz and which Indian mathematician?",
+    "options": ["Madhava of Sangamagrama", "Aryabhata", "Bhaskara I", "Nilakantha Somayaji"],
+    "answer": "Madhava of Sangamagrama",
+    "hint": "He discovered it in the 14th century, roughly 300 years before Leibniz.",
+    "explanation": "The Madhava-Leibniz series expresses pi/4 as an alternating sum of reciprocals of odd integers."
+  },
+  {
+    "id": "Q16",
+    "category": "Applied Statistics",
+    "difficulty": "Medium",
+    "question": "P.C. Mahalanobis founded the Indian Statistical Institute (ISI) in 1931 in which city?",
+    "options": ["Kolkata", "Bengaluru", "Chennai", "New Delhi"],
+    "answer": "Kolkata",
+    "hint": "He started the institute in Presidency College in West Bengal.",
+    "explanation": "P.C. Mahalanobis founded ISI in Kolkata on December 17, 1931."
+  },
+  {
+    "id": "Q17",
+    "category": "Data Science & ML",
+    "difficulty": "Medium",
+    "question": "What does the Mahalanobis distance account for that standard Euclidean distance ignores?",
+    "options": ["Correlations and covariance structure among variables", "Only Manhattan grid steps", "Cosine angle between vectors", "Binary Hamming weight"],
+    "answer": "Correlations and covariance structure among variables",
+    "hint": "It scales coordinate axes by the inverse covariance matrix.",
+    "explanation": "Mahalanobis distance is scale-invariant and adjusts for feature correlations, making it vital for anomaly detection."
+  },
+  {
+    "id": "Q18",
+    "category": "Quantum Physics & Math",
+    "difficulty": "Easy",
+    "question": "Which class of fundamental subatomic particles (including photons and the Higgs particle) is named after Satyendra Nath Bose?",
+    "options": ["Bosons", "Fermions", "Leptons", "Quarks"],
+    "answer": "Bosons",
+    "hint": "These integer-spin particles obey Bose-Einstein statistics.",
+    "explanation": "Paul Dirac coined the term 'boson' to honor S.N. Bose's foundational quantum statistics work."
+  },
+  {
+    "id": "Q19",
+    "category": "Quantum Statistics",
+    "difficulty": "Medium",
+    "question": "Who translated Satyendra Nath Bose's 1924 paper on light quanta into German and helped publish it in Zeitschrift fur Physik?",
+    "options": ["Albert Einstein", "Niels Bohr", "Max Planck", "Erwin Schrodinger"],
+    "answer": "Albert Einstein",
+    "hint": "He also extended Bose's method to atoms, predicting a new state of matter.",
+    "explanation": "Albert Einstein recognized the paper's brilliance, translated it personally, and co-developed Bose-Einstein statistics."
+  },
+  {
+    "id": "Q20",
+    "category": "Estimation Theory",
+    "difficulty": "Medium",
+    "question": "C.R. Rao co-discovered the Cramer-Rao lower bound, which sets the minimum possible variance for which class of statistical estimators?",
+    "options": ["Unbiased estimators", "Non-parametric estimators", "Maximum entropy estimators", "Shrinkage estimators"],
+    "answer": "Unbiased estimators",
+    "hint": "An estimator belongs to this class when its expected value equals the true population parameter.",
+    "explanation": "The Cramer-Rao bound proves that the variance of any unbiased estimator cannot be lower than the inverse Fisher information."
+  },
+  {
+    "id": "Q21",
+    "category": "Statistics Honors",
+    "difficulty": "Easy",
+    "question": "At age 102 in 2023, C.R. Rao was awarded which prestigious global honor often called the 'Nobel Prize of Statistics'?",
+    "options": ["International Prize in Statistics", "Abel Prize", "Fields Medal", "Turing Award"],
+    "answer": "International Prize in Statistics",
+    "hint": "It recognizes major achievements using statistics to advance science and human welfare.",
+    "explanation": "C.R. Rao received the 2023 International Prize in Statistics for his foundational 1945 paper."
+  },
+  {
+    "id": "Q22",
+    "category": "Modern Number Theory",
+    "difficulty": "Easy",
+    "question": "Who became the first mathematician of Indian origin to win the Fields Medal in 2014?",
+    "options": ["Manjul Bhargava", "Akshay Venkatesh", "Subhash Khot", "Narendra Karmarkar"],
+    "answer": "Manjul Bhargava",
+    "hint": "He is a Princeton professor known for using 2x2x2 integer cubes and playing the tabla.",
+    "explanation": "Manjul Bhargava won the 2014 Fields Medal for developing powerful new methods in the geometry of numbers."
+  },
+  {
+    "id": "Q23",
+    "category": "Modern Number Theory",
+    "difficulty": "Medium",
+    "question": "Which Australian-Indian mathematician won the Fields Medal in 2018 for his synthesis of analytic number theory, homogeneous dynamics, and topology?",
+    "options": ["Akshay Venkatesh", "Manjul Bhargava", "Kannan Soundararajan", "S.R.S. Varadhan"],
+    "answer": "Akshay Venkatesh",
+    "hint": "Born in New Delhi and raised in Perth, he earned his PhD at age 20.",
+    "explanation": "Akshay Venkatesh was awarded the 2018 Fields Medal at the International Congress of Mathematicians."
+  },
+  {
+    "id": "Q24",
+    "category": "Probability Theory",
+    "difficulty": "Medium",
+    "question": "Which Indian-American mathematician won the 2007 Abel Prize for his fundamental contributions to probability theory and the theory of large deviations?",
+    "options": ["S.R. Srinivasa Varadhan", "Harish-Chandra", "C.R. Rao", "K. Chandrasekharan"],
+    "answer": "S.R. Srinivasa Varadhan",
+    "hint": "He is a longtime professor at the Courant Institute of Mathematical Sciences (NYU).",
+    "explanation": "S.R.S. Varadhan won the 2007 Abel Prize for creating a unified theory of large deviations."
+  },
+  {
+    "id": "Q25",
+    "category": "Computer Science & Optimization",
+    "difficulty": "Medium",
+    "question": "In 1984, which Indian mathematician invented the first practically efficient polynomial-time interior-point algorithm for linear programming?",
+    "options": ["Narendra Karmarkar", "Manindra Agrawal", "Subhash Khot", "Rajeev Motwani"],
+    "answer": "Narendra Karmarkar",
+    "hint": "His algorithm cuts straight through the interior of the feasible polytope rather than walking along edges like the Simplex method.",
+    "explanation": "Karmarkar's algorithm revolutionized optimization and operations research."
+  },
+  {
+    "id": "Q26",
+    "category": "Computational Number Theory",
+    "difficulty": "Medium",
+    "question": "In 2002, Manindra Agrawal, Neeraj Kayal, and Nitin Saxena at IIT Kanpur published the AKS test. What does the AKS algorithm determine in polynomial time?",
+    "options": ["Whether a given integer is prime", "The shortest path in a weighted graph", "The eigenvalues of a sparse matrix", "Whether two graphs are isomorphic"],
+    "answer": "Whether a given integer is prime",
+    "hint": "It was the first unconditional, deterministic, general polynomial-time primality test.",
+    "explanation": "The AKS primality test proved that PRIMES is in the complexity class P."
+  },
+  {
+    "id": "Q27",
+    "category": "Theoretical Computer Science",
+    "difficulty": "Hard",
+    "question": "Which Indian-American computer scientist and Nevanlinna Prize winner formulated the famous 'Unique Games Conjecture' in computational complexity?",
+    "options": ["Subhash Khot", "Madhu Sudan", "Sanjeev Arora", "Umesh Vazirani"],
+    "answer": "Subhash Khot",
+    "hint": "He is a professor at NYU Courant and won the Rolf Nevanlinna Prize in 2014.",
+    "explanation": "Subhash Khot proposed the Unique Games Conjecture in 2002, central to hardness of approximation."
+  },
+  {
+    "id": "Q28",
+    "category": "Representation Theory",
+    "difficulty": "Hard",
+    "question": "Harish-Chandra laid foundational groundwork for the Langlands program through his work on harmonic analysis and which major theorem for semisimple Lie groups?",
+    "options": ["Harish-Chandra's Character Formula", "Galois Correspondence Theorem", "Fermat's Last Theorem", "Atiyah-Singer Index Theorem"],
+    "answer": "Harish-Chandra's Character Formula",
+    "hint": "It describes characters of irreducible representations as locally integrable analytic functions.",
+    "explanation": "Harish-Chandra's Character Formula is a cornerstone of modern representation theory."
+  },
+  {
+    "id": "Q29",
+    "category": "Ancient Geometry",
+    "difficulty": "Easy",
+    "question": "Ancient Indian geometric texts known as the Shulba Sutras (c. 800–500 BCE) were primarily composed to provide accurate measurements for building what?",
+    "options": ["Vedic fire altars (Vedis)", "Stepwells (Baolis)", "Harappan granaries", "Sundials"],
+    "answer": "Vedic fire altars (Vedis)",
+    "hint": "They contain early statements of the Pythagorean theorem and geometric square-to-circle transformations.",
+    "explanation": "The Shulba Sutras detail geometric constructions for sacred fire altars of specific shapes and areas."
+  },
+  {
+    "id": "Q30",
+    "category": "Ancient Geometry",
+    "difficulty": "Medium",
+    "question": "Which author of the earliest Shulba Sutra (c. 800 BCE) stated the diagonal theorem of a rectangle centuries before Pythagoras?",
+    "options": ["Baudhayana", "Apastamba", "Katyayana", "Pingala"],
+    "answer": "Baudhayana",
+    "hint": "The Baudhayana Shulba Sutra also gives a remarkably accurate approximation for sqrt(2).",
+    "explanation": "Baudhayana explicitly stated that the rope stretched across the diagonal produces an area equal to the sum of the areas of both sides."
+  },
+  {
+    "id": "Q31",
+    "category": "Combinatorics & Binary",
+    "difficulty": "Medium",
+    "question": "In his ancient treatise Chandahshastra on Sanskrit prosody, which scholar described binary numbers (laghu and guru syllables) and Meru Prastara (Pascal's triangle)?",
+    "options": ["Pingala", "Panini", "Varahamihira", "Hemachandra"],
+    "answer": "Pingala",
+    "hint": "His work analyzed patterns of short and long syllables in poetry.",
+    "explanation": "Pingala used binary representations and binomial coefficients (Meru Prastara) to classify poetic meters."
+  },
+  {
+    "id": "Q32",
+    "category": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "Which 12th-century Jain scholar described the Fibonacci sequence (1, 1, 2, 3, 5, 8...) around 1150 CE while counting poetic meter combinations—50 years before Fibonacci?",
+    "options": ["Acharya Hemachandra", "Mahaviracharya", "Shridhara", "Bhaskara I"],
+    "answer": "Acharya Hemachandra",
+    "hint": "In Indian mathematics, these numbers are also called Hemachandra numbers.",
+    "explanation": "Hemachandra showed that the number of ways to form a meter of length n using beats of length 1 and 2 is the sum of the previous two counts."
+  },
+  {
+    "id": "Q33",
+    "category": "Combinatorics",
+    "difficulty": "Medium",
+    "question": "Which 6th-century polymath from Ujjain wrote Brihat Samhita and constructed a famous 4x4 pan-diagonal magic square?",
+    "options": ["Varahamihira", "Brahmagupta", "Aryabhata", "Bhaskara I"],
+    "answer": "Varahamihira",
+    "hint": "He also discovered key trigonometric identities such as sin^2(x) + cos^2(x) = 1.",
+    "explanation": "Varahamihira used a 4x4 magic square (with magic constant 34) to describe perfume-mixing combinations."
+  },
+  {
+    "id": "Q34",
+    "category": "Trigonometry",
+    "difficulty": "Hard",
+    "question": "Which 7th-century mathematician wrote a commentary on Aryabhatiya and gave a remarkably accurate rational approximation formula for the sine function without infinite series?",
+    "options": [
+      "Bhaskara I",
+      "Bhaskara II",
+      "Madhava",
+      "Nilakantha"
+    ],
+    "answer": "Bhaskara I",
+    "hint": "He is also credited as the first to write numbers in the Hindu decimal system with a circle for zero.",
+    "explanation": "Bhaskara I's sine approximation formula in Mahabhaskariya is accurate to within less than 1% across [0, pi]."
+  },
+ {
+    "id": "Q35",
+    "category": "Algebraic Treatises",
+    "difficulty": "Medium",
+    "question": "Which 9th-century Jain mathematician wrote Ganita Sara Samgraha, the earliest surviving Indian text devoted entirely to mathematics separate from astronomy?",
+    "options": ["Mahaviracharya", "Shridharacharya", "Brahmagupta", "Narayana Pandita"],
+    "answer": "Mahaviracharya",
+    "hint": "He worked under the Rashtrakuta king Amoghavarsha and gave the general formula for nCr combinations.",
+    "explanation": "Mahaviracharya's Ganita Sara Samgraha systematized arithmetic, fractions, and combinatorics."
+  },
+  {
+    "id": "Q36",
+    "category": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "Which 8th/9th-century mathematician authored Patiganita and derived the famous quadratic root formula still known in India as 'Sridharacharya's Formula'?",
+    "options": ["Sridharacharya", "Bhaskara II", "Aryabhata II", "Kamalakara"],
+    "answer": "Sridharacharya",
+    "hint": "He solved ax^2 + bx + c = 0 by multiplying both sides by 4a and completing the square.",
+    "explanation": "Sridharacharya's method of multiplying by 4a avoids fractions while completing the square."
+  },
+  {
+    "id": "Q37",
+    "category": "Planetary Models",
+    "difficulty": "Hard",
+    "question": "Which Kerala School astronomer-mathematician authored Tantrasangraha (1500 CE) and proposed a quasi-heliocentric planetary model where Mercury and Venus orbit the Sun?",
+    "options": ["Nilakantha Somayaji", "Jyesthadeva", "Parameshvara", "Achyuta Pisharati"],
+    "answer": "Nilakantha Somayaji",
+    "hint": "His planetary model preceded Tycho Brahe's geo-heliocentric system by nearly a century.",
+    "explanation": "Nilakantha Somayaji revised Aryabhata's planetary model in Tantrasangraha and Aryabhatiyabhasya."
+  },
+  {
+    "id": "Q38",
+    "category": "Number Theory",
+    "difficulty": "Hard",
+    "question": "In his last letter to G.H. Hardy in January 1920, Srinivasa Ramanujan introduced which mysterious functions later linked to harmonic weak Maass forms in 2002?",
+    "options": ["Mock theta functions", "Bessel functions", "Riemann zeta zeros", "Hypergeometric polynomials"],
+    "answer": "Mock theta functions",
+    "hint": "Dutch mathematician Sander Zwegers unlocked their modular transformation properties in 2002.",
+    "explanation": "Ramanujan's mock theta functions now play a major role in number theory and quantum black hole physics."
+  },
+  {
+    "id": "Q39",
+    "category": "Mental Calculation",
+    "difficulty": "Easy",
+    "question": "Which Indian mathematical prodigy, famously known as the 'Human Computer', earned a place in the 1982 Guinness Book of World Records by multiplying two 13-digit numbers in 28 seconds?",
+    "options": ["Shakuntala Devi", "Srinivasa Ramanujan", "D.R. Kaprekar", "Vashishtha Narayan Singh"],
+    "answer": "Shakuntala Devi",
+    "hint": "She also extracted the 23rd root of a 201-digit number mentally in 50 seconds.",
+    "explanation": "Shakuntala Devi demonstrated extraordinary mental arithmetic feats worldwide and authored several math books."
+  },
+  {
+    "id": "Q40",
+    "category": "Space & Firsts",
+    "difficulty": "Easy",
+    "question": "What was the name of India's first artificial satellite, launched on April 19, 1975, named in honor of a classical Indian mathematician?",
+    "options": ["Aryabhata", "Bhaskara-I", "Brahmagupta", "Ramanujan"],
+    "answer": "Aryabhata",
+    "hint": "It was built by ISRO and launched from Kapustin Yar.",
+    "explanation": "India's first satellite was named Aryabhata after the 5th-century astronomer-mathematician."
+  },
+  {
+    "id": "Q41",
+    "category": "Algebra & Quadratic Forms",
+    "difficulty": "Hard",
+    "question": "Which distinguished Indian mathematician won the Infosys Prize in Mathematical Sciences in 2019 for her seminal contributions to quadratic forms, central simple algebras, and Galois cohomology?",
+    "options": ["Raman Parimala", "Sujatha Ramdorai", "Neena Gupta", "Mangala Narlikar"],
+    "answer": "Raman Parimala",
+    "hint": "She spent decades at TIFR Mumbai before becoming Arts & Sciences Distinguished Professor at Emory University.",
+    "explanation": "Raman Parimala is internationally acclaimed for resolving major conjectures in algebraic groups and quadratic forms."
+  },
+  {
+    "id": "Q42",
+    "category": "Commutative Algebra",
+    "difficulty": "Medium",
+    "question": "Which ISI Kolkata mathematician won the Ramanujan Prize for Young Mathematicians in 2021 for solving the 70-year-old Zariski Cancellation Problem in positive characteristic?",
+    "options": ["Neena Gupta", "Sujatha Ramdorai", "Raman Parimala", "Riddhi Shah"],
+    "answer": "Neena Gupta",
+    "hint": "She became the youngest person to receive the Shanti Swarup Bhatnagar Prize in Mathematical Sciences in 2019.",
+    "explanation": "Neena Gupta solved the Zariski Cancellation Problem in affine algebraic geometry."
+  },
+  {
+    "id": "Q43",
+    "category": "Number Theory Awards",
+    "difficulty": "Medium",
+    "question": "Who became the first Indian mathematician to win the prestigious ICTP Ramanujan Prize (in 2006) for her contributions to Iwasawa theory?",
+    "options": ["Sujatha Ramdorai", "Neena Gupta", "Amalendu Krishna", "Ritabrata Munshi"],
+    "answer": "Sujatha Ramdorai",
+    "hint": "She also served on India's National Knowledge Commission.",
+    "explanation": "Sujatha Ramdorai won the 2006 ICTP Ramanujan Prize for her work in algebraic number theory and Iwasawa theory."
+  },
+  {
+    "id": "Q44",
+    "category": "Classical Combinatorics",
+    "difficulty": "Hard",
+    "question": "Which 14th-century mathematician wrote Ganita Kaumudi (1356 CE) and studied super-Fibonacci sequences (Narayana's cows sequence) and magic squares?",
+    "options": ["Narayana Pandita", "Madhava", "Kamalakara", "Ganesha Daivajna"],
+    "answer": "Narayana Pandita",
+    "hint": "His sequence satisfies a(n) = a(n-1) + a(n-3).",
+    "explanation": "Narayana Pandita made major contributions to combinatorics, partitions, and magic squares in Ganita Kaumudi."
+  },
+  {
+    "id": "Q45",
+    "category": "Encoding Systems",
+    "difficulty": "Medium",
+    "question": "What is the name of the ancient Indian alphanumeric encoding system that assigns digits 0–9 to Sanskrit consonants so mathematical constants like pi could be memorized as poetic verses?",
+    "options": ["Katapayadi system", "Brahmi numeral cipher", "Aryabhata cipher", "Bakhshali code"],
+    "answer": "Katapayadi system",
+    "hint": "Named after the first letters of the four consonant groups (ka, ta, pa, ya) that each represent the digit 1.",
+    "explanation": "The Katapayadi system allowed astronomers to embed long decimal expansions into memorable Sanskrit shlokas."
+  },
+  {
+    "id": "Q46",
+    "category": "Historical Manuscripts",
+    "difficulty": "Medium",
+    "question": "Which ancient birch-bark mathematical manuscript, discovered in 1881 near Peshawar, contains the earliest known physical examples of a dot symbol used as a placeholder zero?",
+    "options": ["Bakhshali Manuscript", "Bower Manuscript", "Gilgit Manuscript", "Spitzer Manuscript"],
+    "answer": "Bakhshali Manuscript",
+    "hint": "Now housed at the Bodleian Library in Oxford, it is written in Sharada script.",
+    "explanation": "The Bakhshali Manuscript contains arithmetic rules, fractions, square root approximations, and early placeholder zeros."
+  },
+  {
+    "id": "Q47",
+    "category": "Infinite Series for Pi",
+    "difficulty": "Hard",
+    "question": "Which famous rapidly converging series for 1/pi, discovered by Srinivasa Ramanujan in 1914, computes roughly 8 additional decimal digits of pi per term and powers modern record-breaking pi algorithms?",
+    "options": ["Ramanujan-Sato series", "Wallis product", "Viete's formula", "Bailey-Borwein-Plouffe formula"],
+    "answer": "Ramanujan-Sato series",
+    "hint": "It involves 1103 and 26390 inside the numerator and denominator powers of 396^4.",
+    "explanation": "Ramanujan's 1/pi formula inspired the Chudnovsky algorithm used to compute trillions of digits of pi."
+  },
+  {
+    "id": "Q48",
+    "category": "Logical Reasoning & Puzzles",
+    "difficulty": "Easy",
+    "question": "Using Ramanujan's famous number 1729: if 1729 = 10^3 + 9^3, what is the other pair of positive integers whose cubes sum to 1729?",
+    "options": ["12 and 1", "11 and 8", "13 and 2", "12 and 3"],
+    "answer": "12 and 1",
+    "hint": "Calculate 12^3 + 1^3.",
+    "explanation": "12^3 + 1^3 = 1728 + 1 = 1729."
+  },
+  {
+    "id": "Q49",
+    "category": "Logical Reasoning & Puzzles",
+    "difficulty": "Easy",
+    "question": "Take the number 2026, reverse its digits to get 6202, and find the positive difference between them. By which single-digit prime number is that difference always guaranteed to be divisible?",
+    "options": ["3", "7", "5", "2"],
+    "answer": "3",
+    "hint": "The difference between any integer and the reverse of its digits is always divisible by 9.",
+    "explanation": "6202 - 2026 = 4176. Since the difference of any number and its reversal is a multiple of 9, it is always divisible by 3."
+  },
+  {
+    "id": "Q50",
+    "category": "Applied Mathematics",
+    "difficulty": "Medium",
+    "question": "Which renowned Indian fluid dynamicist and aerospace scientist co-developed the Roddam-Narasimha transition model for laminar-to-turbulent boundary layer flows?",
+    "options": ["Roddam Narasimha", "Satish Dhawan", "Homi J. Bhabha", "Vikram Sarabhai"],
+    "answer": "Roddam Narasimha",
+    "hint": "He served as Director of the National Aerospace Laboratories (NAL) and was awarded the Padma Vibhushan.",
+    "explanation": "Roddam Narasimha made landmark mathematical contributions to fluid dynamics, turbulence, and atmospheric science."
+  }
+]
