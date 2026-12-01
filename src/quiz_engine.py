@@ -1,33 +1,42 @@
-import random
 import streamlit as st
-from src.config import PASSING_THRESHOLD, QUESTIONS_PER_ATTEMPT
+from src.config import PASSING_THRESHOLD
 
 
-def init_session_state(all_questions: list[dict]) -> None:
-    if "active_questions" not in st.session_state:
-        sample_size = min(QUESTIONS_PER_ATTEMPT, len(all_questions))
-        st.session_state.active_questions = random.sample(all_questions, sample_size)
+def split_questions_by_round(all_questions: list[dict]) -> dict[str, list[dict]]:
+    return {
+        "quiz_1": all_questions[0:20],   # Q01 - Q20: Preliminary Quiz Competition
+        "quiz_2": all_questions[20:35],  # Q21 - Q35: Mathematics-Themed Treasure Hunt
+        "quiz_3": all_questions[35:50],  # Q36 - Q50: Mathematical Model Presentations
+    }
 
+
+def init_session_state() -> None:
     defaults = {
-        "current_idx": 0,
-        "answers": {},
-        "quiz_submitted": False,
         "user_name": "",
         "department": "",
-        "show_hint": False,
+        "quiz_1_idx": 0,
+        "quiz_1_answers": {},
+        "quiz_1_submitted": False,
+        "quiz_1_hint": False,
+        "quiz_2_idx": 0,
+        "quiz_2_answers": {},
+        "quiz_2_submitted": False,
+        "quiz_2_hint": False,
+        "quiz_3_idx": 0,
+        "quiz_3_answers": {},
+        "quiz_3_submitted": False,
+        "quiz_3_hint": False,
     }
     for key, value in defaults.items():
         if key not in st.session_state:
             st.session_state[key] = value
 
 
-def reset_quiz_state(all_questions: list[dict]) -> None:
-    sample_size = min(QUESTIONS_PER_ATTEMPT, len(all_questions))
-    st.session_state.active_questions = random.sample(all_questions, sample_size)
-    st.session_state.current_idx = 0
-    st.session_state.answers = {}
-    st.session_state.quiz_submitted = False
-    st.session_state.show_hint = False
+def reset_round_state(round_key: str) -> None:
+    st.session_state[f"{round_key}_idx"] = 0
+    st.session_state[f"{round_key}_answers"] = {}
+    st.session_state[f"{round_key}_submitted"] = False
+    st.session_state[f"{round_key}_hint"] = False
 
 
 def calculate_results(questions: list[dict], user_answers: dict) -> dict:
