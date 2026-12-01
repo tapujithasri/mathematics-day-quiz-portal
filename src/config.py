@@ -1,7 +1,7 @@
 APP_TITLE = "National Mathematics Day — Preliminary Quiz"
 APP_SUBTITLE = "Celebrating the Legacy of Indian Mathematicians (December 22)"
 PASSING_THRESHOLD = 70.0
-QUESTIONS_PER_ATTEMPT = 15
+QUESTIONS_PER_ATTEMPT = 50
 
 DEPARTMENTS = [
     "1st Year (B.Tech / B.Sc)",
@@ -19,7 +19,7 @@ EVENT_ANNOUNCEMENT = {
         "a series of engaging academic and interactive activities for students:"
     ),
     "activities": [
-        "**1. Preliminary Quiz Competition** *(Live Now — Complete 15 questions below to qualify!)*",
+        "**1. Preliminary Quiz Competition** *(Live Now — Complete all 50 questions below to qualify!)*",
         "**2. Mathematics-Themed Treasure Hunt**",
         "**3. Mathematical Model Presentations**",
     ],
